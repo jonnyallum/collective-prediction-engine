@@ -53,6 +53,8 @@ from .qualify import (
 )
 from .calibrate import ALPHAS, ShrinkageCalibrator
 from .qualify_calibrated import qualify_calibrated_football
+from .tune import (GAMMAS, TemperatureCalibrator, qualify_tuned_football, tune_elo,
+                   tune_poisson)
 from .metrics import (
     MetricError,
     MetricReport,
@@ -84,4 +86,5 @@ __all__ = [
     "BootstrapResult", "calibration_pass", "paired_bootstrap_brier_diff",
     "qualify_football", "row_brier",
     "ALPHAS", "ShrinkageCalibrator", "qualify_calibrated_football",
+    "GAMMAS", "TemperatureCalibrator", "qualify_tuned_football", "tune_elo", "tune_poisson",
 ]
