@@ -15,3 +15,6 @@ docs/CPE-03I-REPORT.md text eol=lf
 data/raw/openfootball_ligue1_2014_2025.csv -text
 data/raw/openfootball_ligue1_2014_2025.manifest.json text eol=lf
 docs/CPE-04B-REPORT.md text eol=lf
+data/raw/openfootball_championship_2010_2025.csv -text
+data/raw/openfootball_championship_2010_2025.manifest.json text eol=lf
+docs/CPE-04C-REPORT.md text eol=lf
