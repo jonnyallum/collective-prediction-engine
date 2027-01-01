@@ -74,6 +74,18 @@ from .shadow import (
     UpcomingFixture,
     WeightVersion,
 )
+from .racing import (
+    RaceForecast,
+    RaceResult,
+    RacingError,
+    devig_market,
+    evaluate_races,
+    market_overround,
+    paired_log_loss_bootstrap,
+    race_brier,
+    race_log_loss,
+    validate_race_probabilities,
+)
 from .metrics import (
     MetricError,
     MetricReport,
@@ -112,4 +124,7 @@ __all__ = [
     "CollectiveAggregator", "qualify_collective_football",
     "LearningProposal", "ShadowConflictError", "ShadowError", "ShadowForecast",
     "ShadowLedger", "ShadowOutcome", "ShadowStatus", "UpcomingFixture", "WeightVersion",
+    "RaceForecast", "RaceResult", "RacingError", "devig_market", "evaluate_races",
+    "market_overround", "paired_log_loss_bootstrap", "race_brier", "race_log_loss",
+    "validate_race_probabilities",
 ]
