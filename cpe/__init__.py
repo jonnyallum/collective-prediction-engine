@@ -57,6 +57,8 @@ from .tune import (GAMMAS, TemperatureCalibrator, qualify_tuned_football, tune_e
                    tune_poisson)
 from .dixon_coles import DixonColesModel
 from .qualify_dc import qualify_dixon_coles_football, tune_dixon_coles
+from .form_model import FormLogisticModel
+from .qualify_form import qualify_form_football, tune_form
 from .metrics import (
     MetricError,
     MetricReport,
@@ -90,4 +92,5 @@ __all__ = [
     "ALPHAS", "ShrinkageCalibrator", "qualify_calibrated_football",
     "GAMMAS", "TemperatureCalibrator", "qualify_tuned_football", "tune_elo", "tune_poisson",
     "DixonColesModel", "qualify_dixon_coles_football", "tune_dixon_coles",
+    "FormLogisticModel", "qualify_form_football", "tune_form",
 ]
