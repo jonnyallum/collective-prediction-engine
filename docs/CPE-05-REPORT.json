@@ -1,0 +1,370 @@
+{
+  "caveat": "Retrospective mechanics simulation over an already-observed holdout using the frozen CPE-04 collective pipeline; not a new fresh-performance claim and not prospective evidence. Scores should reproduce the CPE-04c result. Advisory only: no bets, trades, automatic weight promotion or operational decisions.",
+  "counts": {
+    "forecasts": 2228,
+    "outcomes": 1114
+  },
+  "models": {
+    "collective": {
+      "counts": {
+        "CANCELLED": 0,
+        "LATE": 0,
+        "PENDING": 0,
+        "RESOLVED": 1114,
+        "UNRESOLVED": 0
+      },
+      "metrics": {
+        "accuracy": 0.4578096947935368,
+        "brier": 0.6418142919192353,
+        "ece": 0.027156627041132177,
+        "log_loss": 1.0627614041276192,
+        "n": 1114,
+        "reliability": [
+          {
+            "accuracy": 0.0,
+            "lower": 0.0,
+            "mean_confidence": 0.0,
+            "n": 0,
+            "upper": 0.1
+          },
+          {
+            "accuracy": 0.0,
+            "lower": 0.1,
+            "mean_confidence": 0.0,
+            "n": 0,
+            "upper": 0.2
+          },
+          {
+            "accuracy": 0.0,
+            "lower": 0.2,
+            "mean_confidence": 0.0,
+            "n": 0,
+            "upper": 0.3
+          },
+          {
+            "accuracy": 0.36363636363636365,
+            "lower": 0.3,
+            "mean_confidence": 0.3857029569731253,
+            "n": 88,
+            "upper": 0.4
+          },
+          {
+            "accuracy": 0.4610458911419424,
+            "lower": 0.4,
+            "mean_confidence": 0.43463088925255067,
+            "n": 937,
+            "upper": 0.5
+          },
+          {
+            "accuracy": 0.5113636363636364,
+            "lower": 0.5,
+            "mean_confidence": 0.5473393695889123,
+            "n": 88,
+            "upper": 0.6
+          },
+          {
+            "accuracy": 1.0,
+            "lower": 0.6,
+            "mean_confidence": 0.6060989839981041,
+            "n": 1,
+            "upper": 0.7
+          },
+          {
+            "accuracy": 0.0,
+            "lower": 0.7,
+            "mean_confidence": 0.0,
+            "n": 0,
+            "upper": 0.8
+          },
+          {
+            "accuracy": 0.0,
+            "lower": 0.8,
+            "mean_confidence": 0.0,
+            "n": 0,
+            "upper": 0.9
+          },
+          {
+            "accuracy": 0.0,
+            "lower": 0.9,
+            "mean_confidence": 0.0,
+            "n": 0,
+            "upper": 1.0
+          }
+        ]
+      }
+    },
+    "frequency": {
+      "counts": {
+        "CANCELLED": 0,
+        "LATE": 0,
+        "PENDING": 0,
+        "RESOLVED": 1114,
+        "UNRESOLVED": 0
+      },
+      "metrics": {
+        "accuracy": 0.4506283662477558,
+        "brier": 0.6465907861178015,
+        "ece": 0.02474015624549286,
+        "log_loss": 1.0696776309532408,
+        "n": 1114,
+        "reliability": [
+          {
+            "accuracy": 0.0,
+            "lower": 0.0,
+            "mean_confidence": 0.0,
+            "n": 0,
+            "upper": 0.1
+          },
+          {
+            "accuracy": 0.0,
+            "lower": 0.1,
+            "mean_confidence": 0.0,
+            "n": 0,
+            "upper": 0.2
+          },
+          {
+            "accuracy": 0.0,
+            "lower": 0.2,
+            "mean_confidence": 0.0,
+            "n": 0,
+            "upper": 0.3
+          },
+          {
+            "accuracy": 0.0,
+            "lower": 0.3,
+            "mean_confidence": 0.0,
+            "n": 0,
+            "upper": 0.4
+          },
+          {
+            "accuracy": 0.4506283662477558,
+            "lower": 0.4,
+            "mean_confidence": 0.42588821000226296,
+            "n": 1114,
+            "upper": 0.5
+          },
+          {
+            "accuracy": 0.0,
+            "lower": 0.5,
+            "mean_confidence": 0.0,
+            "n": 0,
+            "upper": 0.6
+          },
+          {
+            "accuracy": 0.0,
+            "lower": 0.6,
+            "mean_confidence": 0.0,
+            "n": 0,
+            "upper": 0.7
+          },
+          {
+            "accuracy": 0.0,
+            "lower": 0.7,
+            "mean_confidence": 0.0,
+            "n": 0,
+            "upper": 0.8
+          },
+          {
+            "accuracy": 0.0,
+            "lower": 0.8,
+            "mean_confidence": 0.0,
+            "n": 0,
+            "upper": 0.9
+          },
+          {
+            "accuracy": 0.0,
+            "lower": 0.9,
+            "mean_confidence": 0.0,
+            "n": 0,
+            "upper": 1.0
+          }
+        ]
+      }
+    }
+  },
+  "proposals": 0,
+  "protocol": {
+    "document": "docs/CPE-05-PROTOCOL.md",
+    "id": "CPE-05",
+    "issued_at": "kickoff - 1s",
+    "model_version": "cpe04-frozen",
+    "observation_cutoff": "kickoff - 1h",
+    "status": "retrospective-simulation"
+  },
+  "provenance": {
+    "csv_sha256": "0147ae45cd03939639b2319acd82bdc2563c14e0fb7a6cee948232f1c57322b7",
+    "exclusions": 0,
+    "manifest_digest": "13ace93162d4b5a10024d7e55e98d48ebe0419ad756f2507367042c7ec3e7b2a",
+    "provenance_digest": "74aa3839365e7c8f4ed9bad737be69d61fe8b5e73ef9d19b79463f73e4f8839a",
+    "row_count": 7196,
+    "source_commit": "968ca0175b30f684414ef1e71b8aafd840823fc4",
+    "source_id": "openfootball-football-json-championship-2010-2025"
+  },
+  "selected": {
+    "alpha": 0.0,
+    "base_rates": {
+      "away": 0.29347826086956524,
+      "draw": 0.280570652173913,
+      "home": 0.42595108695652173
+    },
+    "family": "linear",
+    "gamma": 1.0,
+    "grids": {
+      "alpha": [
+        0.0,
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3
+      ],
+      "family": [
+        "linear",
+        "log_pool"
+      ],
+      "gamma": [
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0,
+        1.1,
+        1.2,
+        1.3,
+        1.4,
+        1.5
+      ],
+      "w": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.25,
+          0.75
+        ],
+        [
+          0.0,
+          0.5,
+          0.5
+        ],
+        [
+          0.0,
+          0.75,
+          0.25
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.25,
+          0.0,
+          0.75
+        ],
+        [
+          0.25,
+          0.25,
+          0.5
+        ],
+        [
+          0.25,
+          0.5,
+          0.25
+        ],
+        [
+          0.25,
+          0.75,
+          0.0
+        ],
+        [
+          0.5,
+          0.0,
+          0.5
+        ],
+        [
+          0.5,
+          0.25,
+          0.25
+        ],
+        [
+          0.5,
+          0.5,
+          0.0
+        ],
+        [
+          0.75,
+          0.0,
+          0.25
+        ],
+        [
+          0.75,
+          0.25,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333333
+        ]
+      ]
+    },
+    "specialists": {
+      "dixon_coles": {
+        "half_life_days": 1095,
+        "max_goals": 10,
+        "max_iter": 200,
+        "rho": 0.0,
+        "smoothing": 2.0,
+        "tol": 1e-09
+      },
+      "elo": {
+        "draw_base": 0.32,
+        "home_advantage": 50.0,
+        "initial_rating": 1500.0,
+        "k_factor": 10.0
+      },
+      "form_logistic": {
+        "l2": 0.1,
+        "lr": 0.5,
+        "max_iter": 400
+      }
+    },
+    "validation_log_loss": 1.0662038873711817,
+    "w": [
+      0.25,
+      0.25,
+      0.5
+    ]
+  },
+  "splits": {
+    "test": 1114,
+    "train": 4416,
+    "validation": 1666
+  },
+  "versions": [
+    {
+      "action": "initial",
+      "digest": "96e7ffc4bf27d1a8c044ffeecd573b6d68814f7ae97ca003052b9935fb0cf95b",
+      "evidence_digest": "",
+      "parent_id": null,
+      "source": "initial",
+      "version_id": "v0",
+      "weights": {
+        "dixon_coles": 0.25,
+        "elo": 0.25,
+        "form_logistic": 0.5
+      }
+    }
+  ]
+}
