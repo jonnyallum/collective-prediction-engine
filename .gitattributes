@@ -9,3 +9,6 @@ docs/CPE-03D-REPORT.md text eol=lf
 data/raw/openfootball_laliga_2012_2025.csv -text
 data/raw/openfootball_laliga_2012_2025.manifest.json text eol=lf
 docs/CPE-03F-REPORT.md text eol=lf
+data/raw/openfootball_seriea_2013_2024.csv -text
+data/raw/openfootball_seriea_2013_2024.manifest.json text eol=lf
+docs/CPE-03I-REPORT.md text eol=lf
