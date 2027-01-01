@@ -1,0 +1,5 @@
+﻿# Preserve exact bytes for pinned raw datasets and generated evidence
+data/raw/openfootball_epl_2010_2025.csv -text
+data/raw/openfootball_epl_2010_2025.manifest.json text eol=lf
+data/raw/openfootball_football_json_LICENSE.md text eol=lf
+docs/CPE-03-REPORT.md text eol=lf
