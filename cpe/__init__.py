@@ -124,6 +124,11 @@ from .performance import (
     performance_metrics,
     validate_returns,
 )
+from .overfitting import (
+    OverfittingError,
+    probability_of_backtest_overfitting,
+    validate_trial_returns,
+)
 
 __all__ = [
     "AgentOutput", "ConflictError", "ContractError", "DomainPack",
@@ -159,4 +164,6 @@ __all__ = [
     "deflated_sharpe_ratio", "expected_max_sharpe", "family_dsr",
     "PerformanceError", "cost_adjusted_returns", "cost_stress", "equity_curve",
     "performance_metrics", "validate_returns",
+    "OverfittingError", "probability_of_backtest_overfitting",
+    "validate_trial_returns",
 ]
