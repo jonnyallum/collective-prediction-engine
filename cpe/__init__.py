@@ -18,10 +18,41 @@ from .ledger import (
     TenantError,
 )
 
+from .backtest import run_backtest
+from .football import (
+    RESULTS,
+    ChronologicalSplit,
+    EloModel,
+    Fixture,
+    FootballError,
+    FrequencyBaseline,
+    SplitLeakageError,
+    result_from_goals,
+    result_of,
+)
+from .metrics import (
+    MetricError,
+    MetricReport,
+    ReliabilityBin,
+    accuracy,
+    brier_score,
+    evaluate,
+    expected_calibration_error,
+    log_loss,
+    reliability_bins,
+    validate_probabilities,
+)
+
 __all__ = [
     "AgentOutput", "ConflictError", "ContractError", "DomainPack",
     "FeatureSnapshot", "ForecastSnapshot", "Ledger", "LedgerError",
     "LeakageError", "MissingError", "OutcomeRecord", "OutcomeStatus",
     "PredictionRequest", "TenantError", "canonical_json", "digest",
     "to_jsonable",
+    "ChronologicalSplit", "EloModel", "Fixture", "FootballError",
+    "FrequencyBaseline", "MetricError", "MetricReport", "RESULTS",
+    "ReliabilityBin", "SplitLeakageError", "accuracy", "brier_score",
+    "evaluate", "expected_calibration_error", "log_loss",
+    "reliability_bins", "result_from_goals", "result_of", "run_backtest",
+    "validate_probabilities",
 ]
