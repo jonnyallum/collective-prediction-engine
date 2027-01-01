@@ -49,7 +49,7 @@ jobs:
       CLAUDE_CODE_VERSION: ${{ vars.KJ_CLAUDE_CODE_VERSION }}
       CODER_MODEL: ${{ inputs.coder_model }}
       BUDGET_EXPIRES_AT: ${{ vars.KJ_BUDGET_EXPIRES_AT }}
-      MAX_TURNS: "30"
+      MAX_TURNS: "60"
     steps:
       - name: Validate inputs
         run: |
