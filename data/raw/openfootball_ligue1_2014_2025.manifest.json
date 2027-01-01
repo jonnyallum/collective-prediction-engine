@@ -1,0 +1,64 @@
+{
+  "approved": true,
+  "csv_sha256": "4875f8db01b35b837893e862d872d44b4d987fcf5e0c113822be10f76eab9462",
+  "exclusions": [
+    "2019/20 season excluded before build because source incomplete (279/380 scores)"
+  ],
+  "licence_name": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://github.com/openfootball/football.json/blob/968ca0175b30f684414ef1e71b8aafd840823fc4/LICENSE.md",
+  "retrieved_at": "2027-01-01T18:21:00Z",
+  "row_count": 3652,
+  "schema_version": "cpe-football-csv/1",
+  "season_range": [
+    "2014-15",
+    "2024-25"
+  ],
+  "source_commit": "968ca0175b30f684414ef1e71b8aafd840823fc4",
+  "source_files": [
+    {
+      "path": "2014-15/fr.1.json",
+      "sha256": "b591f6135128249d81c950ccdb5f0d6d6662b63f9b9a8161afff328d3888a6d1"
+    },
+    {
+      "path": "2015-16/fr.1.json",
+      "sha256": "6b1ffc6d4de265e57b2f6455e4e502e9bef70d7da407c137ba15dc5a49d44de2"
+    },
+    {
+      "path": "2016-17/fr.1.json",
+      "sha256": "adc7a228339a57392640851d002b993cd206e3036e771565b9fa90abf5352eda"
+    },
+    {
+      "path": "2017-18/fr.1.json",
+      "sha256": "a7fc528ef12098acd01c5bc5b16df78a17806771e7850a0b23bd12f722e0898e"
+    },
+    {
+      "path": "2018-19/fr.1.json",
+      "sha256": "5add69e52b80732444cf8243a64dcf831e5ea267ee588d0b6996275a70eedd14"
+    },
+    {
+      "path": "2020-21/fr.1.json",
+      "sha256": "27eceef1ea5b9b3b601074c3bfbb6a80f7e969d73d513f9dba104b688003c4e2"
+    },
+    {
+      "path": "2021-22/fr.1.json",
+      "sha256": "8abb493061d32faaf413c403b440c043723d9743a9e69d6472bf5410e2d4e039"
+    },
+    {
+      "path": "2022-23/fr.1.json",
+      "sha256": "6301ac1ba1fa0f5b72345759711beac3b3be3c989725cc1c6ef9307ffef692c7"
+    },
+    {
+      "path": "2023-24/fr.1.json",
+      "sha256": "fa328cecf4c12232ac77a5d477059eebe16b68b3712ec87800b89efda8ddfb70"
+    },
+    {
+      "path": "2024-25/fr.1.json",
+      "sha256": "8a637d113aa81ef41c7c6e91b5348419ef916b37e387f8f13df892f0b2d69460"
+    }
+  ],
+  "source_id": "openfootball-football-json-ligue1-2014-2025",
+  "source_repository": "https://github.com/openfootball/football.json",
+  "timezone_conversion": "Europe/Paris local date/time from source -> UTC",
+  "title": "OpenFootball French Ligue 1 2014/15-2024/25 (2019/20 excluded incomplete)",
+  "uri": "https://github.com/openfootball/football.json/tree/968ca0175b30f684414ef1e71b8aafd840823fc4"
+}
