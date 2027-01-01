@@ -46,6 +46,8 @@ data/snapshots/*
 !data/raw/openfootball_seriea_2013_2024.manifest.json
 !data/raw/openfootball_ligue1_2014_2025.csv
 !data/raw/openfootball_ligue1_2014_2025.manifest.json
+!data/raw/openfootball_championship_2010_2025.csv
+!data/raw/openfootball_championship_2010_2025.manifest.json
 
 # Secrets
 *.pem

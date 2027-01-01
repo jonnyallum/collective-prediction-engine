@@ -1,0 +1,76 @@
+{
+  "approved": true,
+  "csv_sha256": "0147ae45cd03939639b2319acd82bdc2563c14e0fb7a6cee948232f1c57322b7",
+  "exclusions": [
+    "2016/17 and 2017/18 absent from source; not included"
+  ],
+  "licence_name": "CC0 1.0 Universal (public domain dedication)",
+  "licence_url": "https://github.com/openfootball/football.json/blob/968ca0175b30f684414ef1e71b8aafd840823fc4/LICENSE.md",
+  "retrieved_at": "2027-01-01T18:30:00Z",
+  "row_count": 7196,
+  "schema_version": "cpe-football-csv/1",
+  "season_range": [
+    "2010-11",
+    "2024-25"
+  ],
+  "source_commit": "968ca0175b30f684414ef1e71b8aafd840823fc4",
+  "source_files": [
+    {
+      "path": "2010-11/en.2.json",
+      "sha256": "05074abf85f8a18599a9221a129b0446c74195f47e02458161a6a36548616e99"
+    },
+    {
+      "path": "2011-12/en.2.json",
+      "sha256": "847816d65c23721fde3152d6b568057c599d0fe80bb73fbd6a2a2502c01a9cdc"
+    },
+    {
+      "path": "2012-13/en.2.json",
+      "sha256": "41e91ae67e0c8ce64c9b6c81a0c956289dc97d40cd2cdc88a52875e16def6b6d"
+    },
+    {
+      "path": "2013-14/en.2.json",
+      "sha256": "4ae286d49a476166e239f759b664a9894c433129c687e117bdc0465a42becb22"
+    },
+    {
+      "path": "2014-15/en.2.json",
+      "sha256": "e99ea33060de1194095f1f0f4b115013aa8820f59bcfb94296b07d39c0a6ffef"
+    },
+    {
+      "path": "2015-16/en.2.json",
+      "sha256": "1f6ceb12cbbf3b4d049ddf83e721ccd78ad90ba3843fc723143eb4af4975dfb9"
+    },
+    {
+      "path": "2018-19/en.2.json",
+      "sha256": "7a7c2243c4a40ea428598930142f62eff7fa140f69f2cf6b0caf73cb190e7f5b"
+    },
+    {
+      "path": "2019-20/en.2.json",
+      "sha256": "9f492b1689a636edce9012794540ff74e8ce26a22aa0a94e36a5b2499ce71852"
+    },
+    {
+      "path": "2020-21/en.2.json",
+      "sha256": "2983c041734c8c67ba9a5e9051bae8b6722ec7a3c8bba18a10fc3d74d386a577"
+    },
+    {
+      "path": "2021-22/en.2.json",
+      "sha256": "3c62d852dcc78649744d06902b2681cfea20cb93d79ea00958f47f566bbaf3b9"
+    },
+    {
+      "path": "2022-23/en.2.json",
+      "sha256": "baa3c014bd0789b086a0bdfe69e3f20bf7d9ce57adbb32336f1a8eb6a63231d8"
+    },
+    {
+      "path": "2023-24/en.2.json",
+      "sha256": "630878e082701dc51e36dc48dfe07250c09bdd0a319bef299a278e9d651c55f6"
+    },
+    {
+      "path": "2024-25/en.2.json",
+      "sha256": "dd597260cf0a9992b7245984a9ff79e208e6fe0a1fb26bb6456ce37a18f86fb6"
+    }
+  ],
+  "source_id": "openfootball-football-json-championship-2010-2025",
+  "source_repository": "https://github.com/openfootball/football.json",
+  "timezone_conversion": "Europe/London local date/time from source -> UTC",
+  "title": "OpenFootball English Championship available seasons 2010/11-2024/25",
+  "uri": "https://github.com/openfootball/football.json/tree/968ca0175b30f684414ef1e71b8aafd840823fc4"
+}
