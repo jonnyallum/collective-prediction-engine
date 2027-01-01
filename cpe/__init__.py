@@ -86,6 +86,14 @@ from .racing import (
     race_log_loss,
     validate_race_probabilities,
 )
+from .racing_shadow import (
+    RacingForecastRecord,
+    RacingShadowConflictError,
+    RacingShadowError,
+    RacingShadowLedger,
+    RacingShadowOutcome,
+    RacingShadowStatus,
+)
 from .pooling import fit_market_weight, log_pool
 from .metrics import (
     MetricError,
@@ -145,6 +153,8 @@ __all__ = [
     "RaceForecast", "RaceResult", "RacingError", "devig_market", "evaluate_races",
     "market_overround", "paired_log_loss_bootstrap", "race_brier", "race_log_loss",
     "validate_race_probabilities", "fit_market_weight", "log_pool",
+    "RacingForecastRecord", "RacingShadowConflictError", "RacingShadowError",
+    "RacingShadowLedger", "RacingShadowOutcome", "RacingShadowStatus",
     "TrialConflictError", "TrialError", "TrialLedger", "TrialRecord",
     "deflated_sharpe_ratio", "expected_max_sharpe", "family_dsr",
     "PerformanceError", "cost_adjusted_returns", "cost_stress", "equity_curve",
