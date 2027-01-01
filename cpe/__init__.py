@@ -44,6 +44,13 @@ from .poisson import (
     outcome_probabilities,
     poisson_pmf,
 )
+from .qualify import (
+    BootstrapResult,
+    calibration_pass,
+    paired_bootstrap_brier_diff,
+    qualify_football,
+    row_brier,
+)
 from .metrics import (
     MetricError,
     MetricReport,
@@ -72,4 +79,6 @@ __all__ = [
     "EXCLUSION_CODES", "ExclusionRecord", "IngestError", "IngestResult",
     "SourceManifest", "load_fixture_csv",
     "PoissonModel", "SimulationResult", "outcome_probabilities", "poisson_pmf",
+    "BootstrapResult", "calibration_pass", "paired_bootstrap_brier_diff",
+    "qualify_football", "row_brier",
 ]
