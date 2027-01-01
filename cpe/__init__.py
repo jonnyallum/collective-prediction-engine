@@ -61,6 +61,8 @@ from .form_model import FormLogisticModel
 from .qualify_form import qualify_form_football, tune_form
 from .ensemble import EnsembleCalibrator
 from .qualify_ensemble import qualify_ensemble_football
+from .collective import CollectiveAggregator
+from .qualify_collective import qualify_collective_football
 from .metrics import (
     MetricError,
     MetricReport,
@@ -96,4 +98,5 @@ __all__ = [
     "DixonColesModel", "qualify_dixon_coles_football", "tune_dixon_coles",
     "FormLogisticModel", "qualify_form_football", "tune_form",
     "EnsembleCalibrator", "qualify_ensemble_football",
+    "CollectiveAggregator", "qualify_collective_football",
 ]
