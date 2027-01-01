@@ -30,6 +30,12 @@ from .football import (
     result_from_goals,
     result_of,
 )
+from .poisson import (
+    PoissonModel,
+    SimulationResult,
+    outcome_probabilities,
+    poisson_pmf,
+)
 from .metrics import (
     MetricError,
     MetricReport,
@@ -55,4 +61,5 @@ __all__ = [
     "evaluate", "expected_calibration_error", "log_loss",
     "reliability_bins", "result_from_goals", "result_of", "run_backtest",
     "validate_probabilities",
+    "PoissonModel", "SimulationResult", "outcome_probabilities", "poisson_pmf",
 ]
