@@ -63,6 +63,17 @@ from .ensemble import EnsembleCalibrator
 from .qualify_ensemble import qualify_ensemble_football
 from .collective import CollectiveAggregator
 from .qualify_collective import qualify_collective_football
+from .shadow import (
+    LearningProposal,
+    ShadowConflictError,
+    ShadowError,
+    ShadowForecast,
+    ShadowLedger,
+    ShadowOutcome,
+    ShadowStatus,
+    UpcomingFixture,
+    WeightVersion,
+)
 from .metrics import (
     MetricError,
     MetricReport,
@@ -99,4 +110,6 @@ __all__ = [
     "FormLogisticModel", "qualify_form_football", "tune_form",
     "EnsembleCalibrator", "qualify_ensemble_football",
     "CollectiveAggregator", "qualify_collective_football",
+    "LearningProposal", "ShadowConflictError", "ShadowError", "ShadowForecast",
+    "ShadowLedger", "ShadowOutcome", "ShadowStatus", "UpcomingFixture", "WeightVersion",
 ]
