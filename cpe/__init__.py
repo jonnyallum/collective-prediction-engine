@@ -51,6 +51,8 @@ from .qualify import (
     qualify_football,
     row_brier,
 )
+from .calibrate import ALPHAS, ShrinkageCalibrator
+from .qualify_calibrated import qualify_calibrated_football
 from .metrics import (
     MetricError,
     MetricReport,
@@ -81,4 +83,5 @@ __all__ = [
     "PoissonModel", "SimulationResult", "outcome_probabilities", "poisson_pmf",
     "BootstrapResult", "calibration_pass", "paired_bootstrap_brier_diff",
     "qualify_football", "row_brier",
+    "ALPHAS", "ShrinkageCalibrator", "qualify_calibrated_football",
 ]
