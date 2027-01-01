@@ -108,6 +108,14 @@ from .trials import (
     expected_max_sharpe,
     family_dsr,
 )
+from .performance import (
+    PerformanceError,
+    cost_adjusted_returns,
+    cost_stress,
+    equity_curve,
+    performance_metrics,
+    validate_returns,
+)
 
 __all__ = [
     "AgentOutput", "ConflictError", "ContractError", "DomainPack",
@@ -139,4 +147,6 @@ __all__ = [
     "validate_race_probabilities", "fit_market_weight", "log_pool",
     "TrialConflictError", "TrialError", "TrialLedger", "TrialRecord",
     "deflated_sharpe_ratio", "expected_max_sharpe", "family_dsr",
+    "PerformanceError", "cost_adjusted_returns", "cost_stress", "equity_curve",
+    "performance_metrics", "validate_returns",
 ]
