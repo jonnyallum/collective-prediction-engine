@@ -30,6 +30,15 @@ from .football import (
     result_from_goals,
     result_of,
 )
+from .ingest import (
+    CSV_COLUMNS,
+    EXCLUSION_CODES,
+    ExclusionRecord,
+    IngestError,
+    IngestResult,
+    SourceManifest,
+    load_fixture_csv,
+)
 from .poisson import (
     PoissonModel,
     SimulationResult,
@@ -62,4 +71,6 @@ __all__ = [
     "reliability_bins", "result_from_goals", "result_of", "run_backtest",
     "validate_probabilities",
     "PoissonModel", "SimulationResult", "outcome_probabilities", "poisson_pmf",
+    "CSV_COLUMNS", "EXCLUSION_CODES", "ExclusionRecord", "IngestError",
+    "IngestResult", "SourceManifest", "load_fixture_csv",
 ]
