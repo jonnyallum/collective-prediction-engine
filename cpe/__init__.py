@@ -9,6 +9,18 @@ from .contracts import (
     OutcomeStatus,
     PredictionRequest,
 )
+from .backtest import run_backtest
+from .football import (
+    RESULTS,
+    ChronologicalSplit,
+    EloModel,
+    Fixture,
+    FootballError,
+    FrequencyBaseline,
+    SplitLeakageError,
+    result_from_goals,
+)
+from .metrics import MetricError, MetricsReport, ReliabilityBin, evaluate, validate_probs
 from .ledger import (
     ConflictError,
     Ledger,
@@ -24,4 +36,8 @@ __all__ = [
     "LeakageError", "MissingError", "OutcomeRecord", "OutcomeStatus",
     "PredictionRequest", "TenantError", "canonical_json", "digest",
     "to_jsonable",
+    "RESULTS", "ChronologicalSplit", "EloModel", "Fixture", "FootballError",
+    "FrequencyBaseline", "MetricError", "MetricsReport", "ReliabilityBin",
+    "SplitLeakageError", "evaluate", "result_from_goals", "run_backtest",
+    "validate_probs",
 ]
