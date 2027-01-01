@@ -38,6 +38,8 @@ data/snapshots/*
 !data/raw/openfootball_epl_2010_2025.csv
 !data/raw/openfootball_epl_2010_2025.manifest.json
 !data/raw/openfootball_football_json_LICENSE.md
+!data/raw/openfootball_bundesliga_2010_2025.csv
+!data/raw/openfootball_bundesliga_2010_2025.manifest.json
 
 # Secrets
 *.pem
