@@ -98,6 +98,15 @@ from .metrics import (
     reliability_bins,
     validate_probabilities,
 )
+from .trials import (
+    TrialConflictError,
+    TrialError,
+    TrialLedger,
+    TrialRecord,
+    deflated_sharpe_ratio,
+    expected_max_sharpe,
+    family_dsr,
+)
 
 __all__ = [
     "AgentOutput", "ConflictError", "ContractError", "DomainPack",
@@ -127,4 +136,6 @@ __all__ = [
     "RaceForecast", "RaceResult", "RacingError", "devig_market", "evaluate_races",
     "market_overround", "paired_log_loss_bootstrap", "race_brier", "race_log_loss",
     "validate_race_probabilities",
+    "TrialConflictError", "TrialError", "TrialLedger", "TrialRecord",
+    "deflated_sharpe_ratio", "expected_max_sharpe", "family_dsr",
 ]
