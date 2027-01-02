@@ -94,6 +94,14 @@ from .racing_shadow import (
     RacingShadowOutcome,
     RacingShadowStatus,
 )
+from .racing_ingest import (
+    RacingIngestError,
+    RacingSnapshot,
+    SnapshotRace,
+    SnapshotRunner,
+    load_racing_snapshot,
+    market_baseline_records,
+)
 from .pooling import fit_market_weight, log_pool
 from .metrics import (
     MetricError,
@@ -179,6 +187,8 @@ __all__ = [
     "RaceForecast", "RaceResult", "RacingError", "devig_market", "evaluate_races",
     "market_overround", "paired_log_loss_bootstrap", "race_brier", "race_log_loss",
     "validate_race_probabilities", "fit_market_weight", "log_pool",
+    "RacingIngestError", "RacingSnapshot", "SnapshotRace", "SnapshotRunner",
+    "load_racing_snapshot", "market_baseline_records",
     "RacingForecastRecord", "RacingShadowConflictError", "RacingShadowError",
     "RacingShadowLedger", "RacingShadowOutcome", "RacingShadowStatus",
     "TrialConflictError", "TrialError", "TrialLedger", "TrialRecord",
