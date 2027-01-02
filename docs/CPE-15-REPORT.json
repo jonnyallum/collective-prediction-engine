@@ -1,0 +1,455 @@
+{
+  "decision": {
+    "collective_beats_market_2026_27": false,
+    "combined_fixed_050_beats_market_2026_27": false,
+    "combined_selected_beats_market_2026_27": false,
+    "no_betting_or_promotion": true,
+    "retrospective_exploratory": true
+  },
+  "market_weight_selection": {
+    "grid": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      1.0
+    ],
+    "grid_results": [
+      {
+        "log_loss": 1.079247562941275,
+        "market_weight": 0.0
+      },
+      {
+        "log_loss": 1.0758429537253895,
+        "market_weight": 0.05
+      },
+      {
+        "log_loss": 1.0726013215738126,
+        "market_weight": 0.1
+      },
+      {
+        "log_loss": 1.0695225077829482,
+        "market_weight": 0.15
+      },
+      {
+        "log_loss": 1.0666061974400993,
+        "market_weight": 0.2
+      },
+      {
+        "log_loss": 1.0638519215474203,
+        "market_weight": 0.25
+      },
+      {
+        "log_loss": 1.0612590601384595,
+        "market_weight": 0.3
+      },
+      {
+        "log_loss": 1.0588268463307093,
+        "market_weight": 0.35
+      },
+      {
+        "log_loss": 1.056554371243604,
+        "market_weight": 0.4
+      },
+      {
+        "log_loss": 1.0544405896996423,
+        "market_weight": 0.45
+      },
+      {
+        "log_loss": 1.0524843266169503,
+        "market_weight": 0.5
+      },
+      {
+        "log_loss": 1.0506842839948032,
+        "market_weight": 0.55
+      },
+      {
+        "log_loss": 1.0490390483894052,
+        "market_weight": 0.6
+      },
+      {
+        "log_loss": 1.047547098775527,
+        "market_weight": 0.65
+      },
+      {
+        "log_loss": 1.04620681469027,
+        "market_weight": 0.7
+      },
+      {
+        "log_loss": 1.0450164845580594,
+        "market_weight": 0.75
+      },
+      {
+        "log_loss": 1.0439743141007003,
+        "market_weight": 0.8
+      },
+      {
+        "log_loss": 1.043078434742637,
+        "market_weight": 0.85
+      },
+      {
+        "log_loss": 1.0423269119291467,
+        "market_weight": 0.9
+      },
+      {
+        "log_loss": 1.0417177532837045,
+        "market_weight": 0.95
+      },
+      {
+        "log_loss": 1.0412489165398857,
+        "market_weight": 1.0
+      }
+    ],
+    "season": "2025-26",
+    "selected": 1.0,
+    "selected_log_loss": 1.0412489165398857
+  },
+  "model": {
+    "alpha": 0.0,
+    "base_rates": {
+      "away": 0.29347826086956524,
+      "draw": 0.280570652173913,
+      "home": 0.42595108695652173
+    },
+    "dixon_coles": {
+      "half_life_days": 1095,
+      "max_goals": 10,
+      "max_iter": 200,
+      "rho": 0.0,
+      "smoothing": 2.0,
+      "tol": 1e-09
+    },
+    "elo": {
+      "draw_base": 0.32,
+      "home_advantage": 50.0,
+      "initial_rating": 1500.0,
+      "k_factor": 10.0
+    },
+    "form_logistic": {
+      "l2": 0.1,
+      "lr": 0.5,
+      "max_iter": 400
+    },
+    "gamma": 1.0,
+    "pipeline": "frozen CPE-04c season-start rolling refit",
+    "weights": [
+      0.25,
+      0.25,
+      0.5
+    ]
+  },
+  "protocol": {
+    "document": "docs/CPE-15-PROTOCOL.md",
+    "id": "CPE-15",
+    "purpose": "Benchmark frozen CPE-04c collective pipeline against de-vigged average bookmaker odds on Championship 2025-26 and 2026-27, with a scalar log-linear market+model pool.",
+    "status": "retrospective exploratory"
+  },
+  "provenance": {
+    "historical_csv_sha256": "0147ae45cd03939639b2319acd82bdc2563c14e0fb7a6cee948232f1c57322b7",
+    "historical_manifest_digest": "13ace93162d4b5a10024d7e55e98d48ebe0419ad756f2507367042c7ec3e7b2a",
+    "historical_rows": 7196,
+    "historical_source_commit": "968ca0175b30f684414ef1e71b8aafd840823fc4",
+    "retrieved_at": "2027-01-02T02:45:00Z",
+    "seasons": {
+      "2025-26": {
+        "date_max": "2026-05-02T11:30:00+00:00",
+        "date_min": "2025-08-08T19:00:00+00:00",
+        "exclusions": [],
+        "file": "E1_2526.csv",
+        "rows_read": 552,
+        "scored": 552,
+        "sha256": "98954c319950f19158624b17a154ef1c56eb7b8d169ef317f28f06d11d0b9a74",
+        "url": "https://www.football-data.co.uk/mmz4281/2526/E1.csv"
+      },
+      "2026-27": {
+        "date_max": "2026-12-29T20:15:00+00:00",
+        "date_min": "2026-08-14T19:00:00+00:00",
+        "exclusions": [],
+        "file": "E1_2627.csv",
+        "rows_read": 288,
+        "scored": 288,
+        "sha256": "4176f6d84f7d628a56491f41f5be88a4ee45a36a144242f20b21ce6d8402cd12",
+        "url": "https://www.football-data.co.uk/mmz4281/2627/E1.csv"
+      }
+    },
+    "team_aliases": {
+      "Birmingham": "Birmingham City FC",
+      "Blackburn": "Blackburn Rovers FC",
+      "Bolton": "Bolton Wanderers FC",
+      "Bristol City": "Bristol City FC",
+      "Burnley": "Burnley FC",
+      "Cardiff": "Cardiff City FC",
+      "Charlton": "Charlton Athletic FC",
+      "Coventry": "Coventry City FC",
+      "Derby": "Derby County FC",
+      "Hull": "Hull City AFC",
+      "Ipswich": "Ipswich Town FC",
+      "Leicester": "Leicester City FC",
+      "Lincoln": "Lincoln City FC",
+      "Middlesbrough": "Middlesbrough FC",
+      "Millwall": "Millwall FC",
+      "Norwich": "Norwich City FC",
+      "Oxford": "Oxford United FC",
+      "Portsmouth": "Portsmouth FC",
+      "Preston": "Preston North End FC",
+      "QPR": "Queens Park Rangers FC",
+      "Sheffield United": "Sheffield United FC",
+      "Sheffield Weds": "Sheffield Wednesday FC",
+      "Southampton": "Southampton FC",
+      "Stoke": "Stoke City FC",
+      "Swansea": "Swansea City AFC",
+      "Watford": "Watford FC",
+      "West Brom": "West Bromwich Albion FC",
+      "West Ham": "West Ham United FC",
+      "Wolves": "Wolverhampton Wanderers FC",
+      "Wrexham": "Wrexham AFC"
+    },
+    "team_aliases_digest": "0d1c54ccf59116d9da7d91eea8a0747fdd29575bbc8d5f90cac3acf262bf9097"
+  },
+  "seasons": {
+    "2025-26": {
+      "comparisons_vs_market": {
+        "collective_vs_market": {
+          "brier_baseline_minus_challenger": {
+            "ci_lower": -0.03799497203575632,
+            "ci_upper": -0.010704824995840856,
+            "mean_difference": -0.02513958301527,
+            "resamples": 2000,
+            "seed": 20270101
+          },
+          "log_loss_challenger_minus_market": {
+            "ci_lower": 0.019121713242068863,
+            "ci_upper": 0.05740565263643383,
+            "interpretation": "challenger minus market log loss; negative means challenger better",
+            "mean_difference": 0.03799864640138937,
+            "resamples": 2000,
+            "seed": 20270101
+          }
+        },
+        "combined_fixed_050_vs_market": {
+          "brier_baseline_minus_challenger": {
+            "ci_lower": -0.012790298696492834,
+            "ci_upper": 0.0004056601570846868,
+            "mean_difference": -0.0065284217177522,
+            "resamples": 2000,
+            "seed": 20270101
+          },
+          "log_loss_challenger_minus_market": {
+            "ci_lower": 0.0019001469942650918,
+            "ci_upper": 0.020710880403051336,
+            "interpretation": "challenger minus market log loss; negative means challenger better",
+            "mean_difference": 0.011235410077064724,
+            "resamples": 2000,
+            "seed": 20270101
+          }
+        },
+        "combined_selected_vs_market": {
+          "brier_baseline_minus_challenger": {
+            "ci_lower": 0.0,
+            "ci_upper": 0.0,
+            "mean_difference": 0.0,
+            "resamples": 2000,
+            "seed": 20270101
+          },
+          "log_loss_challenger_minus_market": {
+            "ci_lower": 0.0,
+            "ci_upper": 0.0,
+            "interpretation": "challenger minus market log loss; negative means challenger better",
+            "mean_difference": 0.0,
+            "resamples": 2000,
+            "seed": 20270101
+          }
+        }
+      },
+      "models": {
+        "collective": {
+          "accuracy": 0.42391304347826086,
+          "brier": 0.6534076107154876,
+          "ece": 0.0437018709827275,
+          "log_loss": 1.079247562941275,
+          "n": 552
+        },
+        "combined_fixed_050": {
+          "accuracy": 0.4528985507246377,
+          "brier": 0.6347964494179699,
+          "ece": 0.01331774669328578,
+          "log_loss": 1.0524843266169503,
+          "n": 552
+        },
+        "combined_selected_weight": {
+          "accuracy": 0.463768115942029,
+          "brier": 0.6282680277002176,
+          "ece": 0.03345008046951197,
+          "log_loss": 1.0412489165398857,
+          "n": 552
+        },
+        "dixon_coles": {
+          "accuracy": 0.4166666666666667,
+          "brier": 0.6631679296212125,
+          "ece": 0.06014915901582115,
+          "log_loss": 1.0938428791307078,
+          "n": 552
+        },
+        "elo": {
+          "accuracy": 0.4166666666666667,
+          "brier": 0.6535800466126508,
+          "ece": 0.0559209870577764,
+          "log_loss": 1.0796708064902973,
+          "n": 552
+        },
+        "form_logistic": {
+          "accuracy": 0.4329710144927536,
+          "brier": 0.6534524146332892,
+          "ece": 0.026972079906300756,
+          "log_loss": 1.0791924254943848,
+          "n": 552
+        },
+        "frequency": {
+          "accuracy": 0.4166666666666667,
+          "brier": 0.6553546319060857,
+          "ece": 0.012142890216233715,
+          "log_loss": 1.0818889366830982,
+          "n": 552
+        },
+        "market": {
+          "accuracy": 0.463768115942029,
+          "brier": 0.6282680277002176,
+          "ece": 0.03345008046951197,
+          "log_loss": 1.0412489165398857,
+          "n": 552
+        }
+      },
+      "n": 552
+    },
+    "2026-27": {
+      "comparisons_vs_market": {
+        "collective_vs_market": {
+          "brier_baseline_minus_challenger": {
+            "ci_lower": -0.057635195791361775,
+            "ci_upper": -0.008960140086626437,
+            "mean_difference": -0.03289966054541797,
+            "resamples": 2000,
+            "seed": 20270101
+          },
+          "log_loss_challenger_minus_market": {
+            "ci_lower": 0.013809187756179885,
+            "ci_upper": 0.08157577727145879,
+            "interpretation": "challenger minus market log loss; negative means challenger better",
+            "mean_difference": 0.04730436405342573,
+            "resamples": 2000,
+            "seed": 20270101
+          }
+        },
+        "combined_fixed_050_vs_market": {
+          "brier_baseline_minus_challenger": {
+            "ci_lower": -0.020897640922130062,
+            "ci_upper": 0.002889582953833349,
+            "mean_difference": -0.0086414453139152,
+            "resamples": 2000,
+            "seed": 20270101
+          },
+          "log_loss_challenger_minus_market": {
+            "ci_lower": -0.004305048497634212,
+            "ci_upper": 0.029815868746979377,
+            "interpretation": "challenger minus market log loss; negative means challenger better",
+            "mean_difference": 0.012539691217703704,
+            "resamples": 2000,
+            "seed": 20270101
+          }
+        },
+        "combined_selected_vs_market": {
+          "brier_baseline_minus_challenger": {
+            "ci_lower": 0.0,
+            "ci_upper": 0.0,
+            "mean_difference": 0.0,
+            "resamples": 2000,
+            "seed": 20270101
+          },
+          "log_loss_challenger_minus_market": {
+            "ci_lower": 0.0,
+            "ci_upper": 0.0,
+            "interpretation": "challenger minus market log loss; negative means challenger better",
+            "mean_difference": 0.0,
+            "resamples": 2000,
+            "seed": 20270101
+          }
+        }
+      },
+      "models": {
+        "collective": {
+          "accuracy": 0.3923611111111111,
+          "brier": 0.6707041858078923,
+          "ece": 0.07407136168556394,
+          "log_loss": 1.1024423456149925,
+          "n": 288
+        },
+        "combined_fixed_050": {
+          "accuracy": 0.4166666666666667,
+          "brier": 0.6464459705763894,
+          "ece": 0.039405469750601614,
+          "log_loss": 1.0676776727792705,
+          "n": 288
+        },
+        "combined_selected_weight": {
+          "accuracy": 0.4618055555555556,
+          "brier": 0.6378045252624743,
+          "ece": 0.033660725729174,
+          "log_loss": 1.0551379815615667,
+          "n": 288
+        },
+        "dixon_coles": {
+          "accuracy": 0.3958333333333333,
+          "brier": 0.6723032334528298,
+          "ece": 0.06347371820991181,
+          "log_loss": 1.1060607113613317,
+          "n": 288
+        },
+        "elo": {
+          "accuracy": 0.3923611111111111,
+          "brier": 0.683803838112611,
+          "ece": 0.08209646175086828,
+          "log_loss": 1.1238109342057154,
+          "n": 288
+        },
+        "form_logistic": {
+          "accuracy": 0.3715277777777778,
+          "brier": 0.6670978055310184,
+          "ece": 0.07947935917924365,
+          "log_loss": 1.0970045253411498,
+          "n": 288
+        },
+        "frequency": {
+          "accuracy": 0.4236111111111111,
+          "brier": 0.6546980848188415,
+          "ece": 0.0043336702074284195,
+          "log_loss": 1.0813971711489927,
+          "n": 288
+        },
+        "market": {
+          "accuracy": 0.4618055555555556,
+          "brier": 0.6378045252624743,
+          "ece": 0.033660725729174,
+          "log_loss": 1.0551379815615667,
+          "n": 288
+        }
+      },
+      "n": 288
+    }
+  }
+}
