@@ -137,8 +137,20 @@ from .registry import (
     RegistryError,
 )
 from .splits import SplitError, walk_forward_splits
+from .domain_pack import (
+    DomainPack as DomainPackSpec,
+    DomainPackConflictError,
+    DomainPackError,
+    DomainPackRegistry,
+    PredictionEnvelope,
+    PredictionEnvelopeError,
+    validate_prediction_for_pack,
+)
 
 __all__ = [
+    "DomainPackSpec", "DomainPackConflictError", "DomainPackError",
+    "DomainPackRegistry", "PredictionEnvelope", "PredictionEnvelopeError",
+    "validate_prediction_for_pack",
     "SplitError", "walk_forward_splits",
     "AgentOutput", "ConflictError", "ContractError", "DomainPack",
     "FeatureSnapshot", "ForecastSnapshot", "Ledger", "LedgerError",
