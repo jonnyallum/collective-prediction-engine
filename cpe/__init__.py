@@ -129,6 +129,13 @@ from .overfitting import (
     probability_of_backtest_overfitting,
     validate_trial_returns,
 )
+from .registry import (
+    ModelLifecycleEvent,
+    ModelRegistration,
+    ModelRegistry,
+    RegistryConflictError,
+    RegistryError,
+)
 
 __all__ = [
     "AgentOutput", "ConflictError", "ContractError", "DomainPack",
@@ -166,4 +173,6 @@ __all__ = [
     "performance_metrics", "validate_returns",
     "OverfittingError", "probability_of_backtest_overfitting",
     "validate_trial_returns",
+    "ModelLifecycleEvent", "ModelRegistration", "ModelRegistry",
+    "RegistryConflictError", "RegistryError",
 ]
