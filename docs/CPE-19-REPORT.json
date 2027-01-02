@@ -1,0 +1,101 @@
+{
+  "decision": {
+    "no_trading": true,
+    "paper_only": true,
+    "promoted": false
+  },
+  "ewma_corrected": {
+    "scale_constant": 0.5098907202691131,
+    "test_calibrated": {
+      "correlation": 0.3577965225295602,
+      "mae": 0.019773368384867717,
+      "n": 2190,
+      "r2_vs_test_mean": 0.12163379933756069,
+      "rmse": 0.030200847649284466
+    },
+    "validation_calibration": {
+      "intercept": 0.1803048494226853,
+      "slope": 0.04428229010753197
+    }
+  },
+  "har": {
+    "coefficients": {
+      "intercept": 0.009680554715303099,
+      "x1": 0.2989817090718069,
+      "x2": 0.21095095926703222,
+      "x3": 0.32083512458999
+    },
+    "interval_residual_quantiles": {
+      "q10": -0.030660773219317494,
+      "q25": -0.019729746214648618,
+      "q75": 0.011603023849056,
+      "q90": 0.038135419223276096
+    },
+    "test_calibrated": {
+      "correlation": 0.46816678997103256,
+      "mae": 0.01932218117368136,
+      "n": 2190,
+      "r2_vs_test_mean": 0.21385859558373743,
+      "rmse": 0.02857140910103911
+    },
+    "test_interval_50": {
+      "avg_width": 0.031332770063704614,
+      "coverage": 0.5986301369863014,
+      "mean_winkler": 0.10652945181367772,
+      "n": 2190,
+      "nominal": 0.5
+    },
+    "test_interval_80": {
+      "avg_width": 0.06879619244259359,
+      "coverage": 0.8703196347031964,
+      "mean_winkler": 0.0987963696038756,
+      "n": 2190,
+      "nominal": 0.8
+    },
+    "test_raw": {
+      "correlation": 0.4681667899710326,
+      "mae": 0.019023405015755872,
+      "n": 2190,
+      "r2_vs_test_mean": 0.21656618114251236,
+      "rmse": 0.028522164614886693
+    },
+    "validation_calibration": {
+      "intercept": 0.004796178278494594,
+      "slope": 0.9249412452566069
+    }
+  },
+  "protocol": {
+    "document": "docs/CPE-19-PROTOCOL.md",
+    "id": "CPE-19",
+    "status": "exploratory post-hoc, paper only"
+  },
+  "provenance": {
+    "common_dates": 1268,
+    "date_max": "2026-12-31",
+    "date_min": "2023-07-13",
+    "ohlc_table_sha256": "c8c6b81c77e2ded49014c786cb34d749bed195c4c6c9a2d16327087c2084fd74",
+    "pair_rows": {
+      "ADA-USD": 2115,
+      "BTC-USD": 2191,
+      "ETH-USD": 2191,
+      "LTC-USD": 2191,
+      "SOL-USD": 2024,
+      "XRP-USD": 1287
+    },
+    "pairs": [
+      "BTC-USD",
+      "ETH-USD",
+      "SOL-USD",
+      "LTC-USD",
+      "XRP-USD",
+      "ADA-USD"
+    ],
+    "retrieved_at": "2027-01-02T05:05:00Z",
+    "source": "Coinbase Exchange public daily candles (api.exchange.coinbase.com)"
+  },
+  "splits": {
+    "test": 2190,
+    "train": 3090,
+    "validation": 2190
+  }
+}
