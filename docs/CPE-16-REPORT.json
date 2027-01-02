@@ -1,0 +1,232 @@
+{
+  "decision": {
+    "no_trading": true,
+    "paper_only": true,
+    "promoted": false
+  },
+  "multiple_testing": {
+    "family_dsr_selected": {
+      "deflated_sharpe_ratio": 0.6404517808162716,
+      "expected_max_sharpe": 0.009353113954892982,
+      "family": "crypto-tsmom",
+      "n_observations": 720,
+      "n_trials": 4,
+      "sharpe": 0.022635782601842916,
+      "trial_id": "crypto-tsmom-L126",
+      "trial_sharpe_variance": 7.902774088348164e-05
+    },
+    "pbo_validation": {
+      "logit_max": 1.3862943611198906,
+      "logit_mean": -0.40766882055163056,
+      "logit_min": -1.3862943611198906,
+      "n_blocks": 8,
+      "n_combinations": 70,
+      "n_observations": 720,
+      "n_trials": 4,
+      "pbo": 0.6571428571428571
+    },
+    "trial_ledger": {
+      "family": "crypto-tsmom",
+      "n_trials": 4
+    }
+  },
+  "protocol": {
+    "document": "docs/CPE-16-PROTOCOL.md",
+    "id": "CPE-16",
+    "status": "research prototype, paper only"
+  },
+  "provenance": {
+    "close_table_sha256": "e93ecf9e0ecdffebb96deb13832de84133d6f8954a915bbd58ae03e0fc96df0a",
+    "common_dates": 1268,
+    "date_max": "2026-12-31",
+    "date_min": "2023-07-13",
+    "pair_rows": {
+      "ADA-USD": 2115,
+      "BTC-USD": 2191,
+      "ETH-USD": 2191,
+      "LTC-USD": 2191,
+      "SOL-USD": 2024,
+      "XRP-USD": 1287
+    },
+    "pairs": [
+      "BTC-USD",
+      "ETH-USD",
+      "SOL-USD",
+      "LTC-USD",
+      "XRP-USD",
+      "ADA-USD"
+    ],
+    "retrieved_at": "2027-01-02T04:00:00Z",
+    "source": "Coinbase Exchange public daily candles (api.exchange.coinbase.com)"
+  },
+  "strategy": {
+    "base_cost_bps": 10,
+    "kind": "long/flat spot-only time-series momentum, daily equal weight among active",
+    "lookbacks": [
+      21,
+      63,
+      126,
+      252
+    ],
+    "test_end": "2026-12-31",
+    "test_observations": 182,
+    "test_start": "2026-07-03",
+    "universe": [
+      "BTC-USD",
+      "ETH-USD",
+      "SOL-USD",
+      "LTC-USD",
+      "XRP-USD",
+      "ADA-USD"
+    ],
+    "validation_end": "2026-07-02",
+    "validation_observations": 720,
+    "validation_start": "2024-07-13",
+    "warmup_observations": 365
+  },
+  "test": {
+    "buy_hold_equal_weight": {
+      "annualized_return": -0.40893763334589917,
+      "annualized_volatility": 0.5612763330032101,
+      "calmar_ratio": -0.7803532996648571,
+      "max_drawdown": 0.5240416533402601,
+      "n_periods": 182,
+      "sharpe_ratio": -0.6555753962052898,
+      "total_return": -0.2306402086008913
+    },
+    "cost_stress": [
+      {
+        "annualized_return": -0.41780328505909325,
+        "annualized_volatility": 0.3659118953463468,
+        "calmar_ratio": -1.1187066247745712,
+        "cost_bps": 0.0,
+        "max_drawdown": 0.37346993019129043,
+        "n_periods": 182,
+        "sharpe_ratio": -1.29366285516577,
+        "total_return": -0.23641621473769558
+      },
+      {
+        "annualized_return": -0.43842467939134455,
+        "annualized_volatility": 0.36582023900421884,
+        "calmar_ratio": -1.1710082836569913,
+        "cost_bps": 10.0,
+        "max_drawdown": 0.37439929803243543,
+        "n_periods": 182,
+        "sharpe_ratio": -1.39248358686095,
+        "total_return": -0.2500241419326188
+      },
+      {
+        "annualized_return": -0.4680261094893283,
+        "annualized_volatility": 0.36582301514620075,
+        "calmar_ratio": -1.2407896241977452,
+        "cost_bps": 25.0,
+        "max_drawdown": 0.37720021215678606,
+        "n_periods": 182,
+        "sharpe_ratio": -1.5402168047103895,
+        "total_return": -0.2700037125125415
+      },
+      {
+        "annualized_return": -0.5140103485831875,
+        "annualized_volatility": 0.36620151775326926,
+        "calmar_ratio": -1.338390145650494,
+        "cost_bps": 50.0,
+        "max_drawdown": 0.38405120528839853,
+        "n_periods": 182,
+        "sharpe_ratio": -1.784609981118232,
+        "total_return": -0.3021810020459932
+      }
+    ],
+    "metrics_by_lookback_at_10bps": {
+      "126": {
+        "annualized_return": -0.43842467939134455,
+        "annualized_volatility": 0.36582023900421884,
+        "calmar_ratio": -1.1710082836569913,
+        "max_drawdown": 0.37439929803243543,
+        "n_periods": 182,
+        "sharpe_ratio": -1.39248358686095,
+        "total_return": -0.2500241419326188
+      },
+      "21": {
+        "annualized_return": 0.1466718345259166,
+        "annualized_volatility": 0.4144581084514146,
+        "calmar_ratio": 0.5448058801430801,
+        "max_drawdown": 0.26921852327914814,
+        "n_periods": 182,
+        "sharpe_ratio": 0.5333015880042346,
+        "total_return": 0.07062689519852428
+      },
+      "252": {
+        "annualized_return": -0.52554302060614,
+        "annualized_volatility": 0.22075098510214022,
+        "calmar_ratio": -1.653198959162506,
+        "max_drawdown": 0.3178945992516078,
+        "n_periods": 182,
+        "sharpe_ratio": -3.261460287228454,
+        "total_return": -0.31048775088372027
+      },
+      "63": {
+        "annualized_return": 0.3569124751376427,
+        "annualized_volatility": 0.4051644494486526,
+        "calmar_ratio": 1.5634550244621375,
+        "max_drawdown": 0.22828445305641482,
+        "n_periods": 182,
+        "sharpe_ratio": 0.9511842827859104,
+        "total_return": 0.1643789346047344
+      }
+    },
+    "selected_lookback": 126
+  },
+  "validation": {
+    "metrics_by_lookback_at_10bps": {
+      "126": {
+        "metrics": {
+          "annualized_return": 0.09320504443042554,
+          "annualized_volatility": 0.544064653159384,
+          "calmar_ratio": 0.19492275989741253,
+          "max_drawdown": 0.4781639890563789,
+          "n_periods": 720,
+          "sharpe_ratio": 0.4324560193929915,
+          "total_return": 0.1921830296039415
+        },
+        "net_returns_bps": 10
+      },
+      "21": {
+        "metrics": {
+          "annualized_return": -0.1283675896369254,
+          "annualized_volatility": 0.5481581507912907,
+          "calmar_ratio": -0.20458343896421,
+          "max_drawdown": 0.6274583626457767,
+          "n_periods": 720,
+          "sharpe_ratio": 0.026586851012300888,
+          "total_return": -0.2373918485015417
+        },
+        "net_returns_bps": 10
+      },
+      "252": {
+        "metrics": {
+          "annualized_return": 0.00531373282274239,
+          "annualized_volatility": 0.5985626130953408,
+          "calmar_ratio": 0.009921217033484623,
+          "max_drawdown": 0.5355928415645244,
+          "n_periods": 720,
+          "sharpe_ratio": 0.30390563838089274,
+          "total_return": 0.01050896859167083
+        },
+        "net_returns_bps": 10
+      },
+      "63": {
+        "metrics": {
+          "annualized_return": -0.017216342029453435,
+          "annualized_volatility": 0.5231289761558148,
+          "calmar_ratio": -0.03022752450159056,
+          "max_drawdown": 0.5695584508929111,
+          "n_periods": 720,
+          "sharpe_ratio": 0.22897023698931623,
+          "total_return": -0.03367662579926334
+        },
+        "net_returns_bps": 10
+      }
+    },
+    "selected_lookback": 126
+  }
+}
