@@ -136,8 +136,10 @@ from .registry import (
     RegistryConflictError,
     RegistryError,
 )
+from .splits import SplitError, walk_forward_splits
 
 __all__ = [
+    "SplitError", "walk_forward_splits",
     "AgentOutput", "ConflictError", "ContractError", "DomainPack",
     "FeatureSnapshot", "ForecastSnapshot", "Ledger", "LedgerError",
     "LeakageError", "MissingError", "OutcomeRecord", "OutcomeStatus",
